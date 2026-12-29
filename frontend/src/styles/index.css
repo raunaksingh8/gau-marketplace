@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", "Inter", system-ui, sans-serif;
+  --color-gau-forest: #133c24;
+  --color-gau-forest-deep: #0b2616;
+  --color-gau-green: #2e7d32;
+  --color-gau-green-light: #4caf50;
+  --color-gau-cream: #faf8f4;
+  --color-gau-sand: #f2ede2;
+  --color-gau-amber: #d97706;
+  --color-gau-ink: #1a241b;
+  --color-gau-muted: #5c6b5e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-gau-cream);
+    color: var(--color-gau-ink);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+}
+
+.gau-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(19, 60, 36, 0.08);
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px -4px rgba(19, 60, 36, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.gau-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -6px rgba(19, 60, 36, 0.12);
+  border-color: rgba(46, 125, 50, 0.25);
+}
+
+.gau-gradient-forest {
+  background: linear-gradient(135deg, #0b2616 0%, #133c24 55%, #1d5434 100%);
+}
+
+.gau-gradient-hero {
+  background: linear-gradient(95deg, rgba(11, 38, 22, 0.92) 0%, rgba(19, 60, 36, 0.78) 52%, rgba(19, 60, 36, 0.35) 100%);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f2ede2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b6c4b8;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2e7d32;
+}
