@@ -55,7 +55,7 @@ export default function Footer() {
               User Portals
             </h4>
             <ul className="space-y-2.5 text-sm">
-              <li><Link to="/login" className="hover:text-emerald-300 transition-colors">Demo Login (Buyer / Seller / Admin)</Link></li>
+              {/* <li><Link to="/login" className="hover:text-emerald-300 transition-colors">Demo Login (Buyer / Seller / Admin)</Link></li> */}
               <li><Link to="/register" className="hover:text-emerald-300 transition-colors">Register as Farmer / Buyer</Link></li>
               <li><Link to="/buyer" className="hover:text-emerald-300 transition-colors">Buyer Dashboard</Link></li>
               <li><Link to="/seller" className="hover:text-emerald-300 transition-colors">Seller Dashboard</Link></li>
@@ -86,7 +86,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
-          <p>© {new Date().getFullYear()} GAU Marketplace — Swasth Pashu, Khushal Kisan. Frontend Prototype.</p>
+          <p>© {new Date().getFullYear()} GAU Marketplace — Swasth Pashu, Khushal Kisan. Developed by © Raunak Singh.</p>
           <p>Serving Patna, Begusarai, Muzaffarpur, Samastipur, Darbhanga, Vaishali, Nalanda, Khagaria, Purnia &amp; Gaya</p>
         </div>
       </div>
